@@ -1,0 +1,35 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor/IDE
+.idea/
+.vscode/
+nbproject/
+*.sublime-project
+*.sublime-workspace
+
+# PHP / project
+/vendor/
+/node_modules/
+composer.lock
+composer.phar
+/.env
+.env.*
+/.env.local
+
+# Logs, caches and temporary files
+/logs/
+*.log
+/tmp/
+/cache/
+uploads/
+
+# Backups and swap files
+*.bak
+*.swp
+*.swo
+
+# Thrown in by some tools
+.phpunit.result.cache
